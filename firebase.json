@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "lubna-n-sunve-wedding-invitation",
+    "public": ".",
+    "ignore": ["firebase.json", ".firebaserc", ".git/**", ".git", "**/.*", "**/node_modules/**", "README.md"]
+  }
+}
